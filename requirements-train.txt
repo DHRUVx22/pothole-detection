@@ -1,0 +1,12 @@
+# Audit, training, evaluation, export and tests
+-r requirements.txt
+torch>=2.8
+torchvision>=0.23
+scikit-learn>=1.5
+scipy>=1.14
+matplotlib>=3.9
+onnx>=1.17
+onnxscript>=0.5
+pytest>=8.0
+# Only for potholes.baseline_2024:
+# tensorflow>=2.18

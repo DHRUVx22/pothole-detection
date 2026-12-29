@@ -1,0 +1,46 @@
+[
+  {
+    "file": "gentilly.jpg",
+    "title": "Demontluzin Street, Gentilly",
+    "author": "Infrogmation of New Orleans",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gentlly_New_Orleans_Demontluzin_Street_March_2019_27.jpg",
+    "band": {
+      "top": 0.5,
+      "bottom": 0.85
+    }
+  },
+  {
+    "file": "karoo.jpg",
+    "title": "Clean road in the Northern Cape",
+    "author": "South African Tourism",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_straight_and_not_so_narrow,_Northern_Cape_(6253238188).jpg",
+    "band": {
+      "top": 0.6,
+      "bottom": 0.85
+    }
+  },
+  {
+    "file": "lakeview.jpg",
+    "title": "Lakeview street with a barrier",
+    "author": "Infrogmation of New Orleans",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakeview6Sept2008PatrioticPotholeView.jpg",
+    "band": {
+      "top": 0.55,
+      "bottom": 0.85
+    }
+  },
+  {
+    "file": "hennessey.jpg",
+    "title": "Hennessey Street potholes",
+    "author": "Bart Everson",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hennessey_Street_Potholes_New_Orleans.jpg",
+    "band": {
+      "top": 0.3,
+      "bottom": 0.9
+    }
+  }
+]

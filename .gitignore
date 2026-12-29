@@ -1,0 +1,10 @@
+# Dataset is not redistributable (see README: Data)
+data/
+runs/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+# Original notebook contains dataset images; legacy/ has a copy without them
+/PotholeDetection.ipynb

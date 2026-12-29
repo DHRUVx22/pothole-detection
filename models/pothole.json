@@ -1,0 +1,25 @@
+{
+  "run": "cnx",
+  "backbone": "convnext_tiny",
+  "pool": "lse",
+  "input": {
+    "name": "image",
+    "shape": [
+      "batch",
+      3,
+      128,
+      800
+    ],
+    "range": "RGB in [0, 1]"
+  },
+  "road_band": {
+    "top": 0.44,
+    "bottom": 0.6533333333333333
+  },
+  "threshold": 0.6538,
+  "temperature": 0.9949,
+  "file_mb": 55.7,
+  "parameters_millions": 27.8,
+  "cpu_ms_median": 43.7,
+  "max_probability_gap_vs_pytorch": 0.00105
+}

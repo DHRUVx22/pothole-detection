@@ -1,0 +1,130 @@
+{
+  "labelled_images": 4026,
+  "unique_images": 3702,
+  "duplicate_pairs": 324,
+  "duplicate_pairs_positive": 324,
+  "duplicate_pairs_with_conflicting_labels": 0,
+  "images_with_exact_copy_in_2024_train": {
+    "val": 78,
+    "test": 73
+  },
+  "size_of_2024_split": {
+    "train": 2818,
+    "val": 604,
+    "test": 604
+  },
+  "scene_groups": 1775,
+  "split": {
+    "train": {
+      "images": 2644,
+      "potholes": 955,
+      "scenes": 1263
+    },
+    "val": {
+      "images": 529,
+      "potholes": 191,
+      "scenes": 251
+    },
+    "test": {
+      "images": 529,
+      "potholes": 191,
+      "scenes": 261
+    }
+  },
+  "drives": [
+    {
+      "drive": 0,
+      "images": 325,
+      "pothole_rate": 0.526
+    },
+    {
+      "drive": 1,
+      "images": 312,
+      "pothole_rate": 0.343
+    },
+    {
+      "drive": 2,
+      "images": 271,
+      "pothole_rate": 0.21
+    },
+    {
+      "drive": 3,
+      "images": 422,
+      "pothole_rate": 0.329
+    },
+    {
+      "drive": 4,
+      "images": 513,
+      "pothole_rate": 0.251
+    },
+    {
+      "drive": 5,
+      "images": 165,
+      "pothole_rate": 0.139
+    },
+    {
+      "drive": 6,
+      "images": 385,
+      "pothole_rate": 0.112
+    },
+    {
+      "drive": 7,
+      "images": 328,
+      "pothole_rate": 1.0
+    },
+    {
+      "drive": 8,
+      "images": 778,
+      "pothole_rate": 0.202
+    },
+    {
+      "drive": 9,
+      "images": 203,
+      "pothole_rate": 0.901
+    }
+  ],
+  "linear_probe_auc": {
+    "random_split": {
+      "scene": {
+        "mean": 0.9252,
+        "std": 0.0097
+      },
+      "dashboard": {
+        "mean": 0.9293,
+        "std": 0.0082
+      },
+      "road": {
+        "mean": 0.9745,
+        "std": 0.0074
+      }
+    },
+    "scene_held_out": {
+      "scene": {
+        "mean": 0.8687,
+        "std": 0.0166
+      },
+      "dashboard": {
+        "mean": 0.8952,
+        "std": 0.0203
+      },
+      "road": {
+        "mean": 0.957,
+        "std": 0.0084
+      }
+    },
+    "drive_held_out": {
+      "scene": {
+        "mean": 0.6055,
+        "std": 0.1304
+      },
+      "dashboard": {
+        "mean": 0.7086,
+        "std": 0.1126
+      },
+      "road": {
+        "mean": 0.9077,
+        "std": 0.0277
+      }
+    }
+  }
+}
